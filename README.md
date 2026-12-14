@@ -1,5 +1,12 @@
 # REDAXO-AddOn: SliceColumns
 
+> [!WARNING]
+> **slice_columns wird nicht mehr weiterentwickelt.** Version 2.0.1 ist das letzte Release, das Repository ist archiviert.
+> Nachfolger ist **[fluid_columns](https://github.com/FriendsOfREDAXO/fluid_columns)**: Spalten-Blöcke mit echten
+> Modulen in den Spalten, frei gestaltbare Raster (Bootstrap, UIkit, Tailwind, eigenes CSS), Spaltenbreiten per
+> Greifer und Zusammenarbeit mit bloecks. Für neue Projekte bitte fluid_columns verwenden. Eine automatische
+> Übernahme der Breiten aus slice_columns gibt es nicht.
+
 Das REDAXO-AddOn ermöglicht die flexible Darstellung von Slices in responsive Spalten-Layouts. Mit intelligenter Button-Steuerung und nahtloser bloecks-Integration.
 
 ![Screenshot](https://github.com/FriendsOfREDAXO/slice_columns/blob/assets/screenshot.png)
@@ -14,6 +21,10 @@ Screenshot mit AddOn Backend Tools
 - **Modul-/Template-Filter**: Gezielter Ausschluss bestimmter Module oder Templates
 - **bloecks-Integration**: Moderne Drag & Drop-Funktionalität
 - **Tastenkürzel**: Shift+Breiter = sofort 100% 
+
+## Version 2.0.1 (letztes Release)
+
+- Hinweis auf das Ende der Entwicklung und den Nachfolger fluid_columns (README und Backend)
 
 ## 🆕 Was ist neu in Version 2.0.0
 
