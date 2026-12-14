@@ -17,3 +17,5 @@ slice_columns_definitions = Mapping der CSS Classes
 slice_columns_definitions_notice = Hier kann man die Spaltenzahl den CSS-Classes z.B. eines Frameworks zuordnen. Mehr Infos in der Hilfe.
 slice_columns_sidebar_switch = Sidebar unter den Blöcken
 slice_columns_syes  = ja
+
+slice_columns_discontinued = slice_columns wird nicht mehr weiterentwickelt. Nachfolger ist {0} (Spalten-Blöcke mit echten Modulen, frei gestaltbare Raster, Spaltenbreiten per Greifer). Für neue Projekte bitte {0} verwenden.

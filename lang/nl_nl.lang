@@ -17,3 +17,5 @@ slice_columns_definitions = Mapping van de CSS-klassen
 slice_columns_definitions_notice = Hier kunt u het aantal kolommen toewijzen aan de CSS klassen, bijv. van een kader. Meer info in de help.
 slice_columns_sidebar_switch = Zijbalk onder de blokken
 slice_columns_syes = ja
+
+slice_columns_discontinued = slice_columns wordt niet meer verder ontwikkeld. De opvolger is {0}. Gebruik {0} voor nieuwe projecten.

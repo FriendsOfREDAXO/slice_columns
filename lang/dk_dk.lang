@@ -17,3 +17,5 @@ slice_columns_definitions = Kortlægning af CSS-klasser
 slice_columns_definitions_notice = Her kan du tildele antallet af kolonner til CSS-klasserne, f.eks. for en ramme. For yderligere oplysninger se hjælp.
 slice_columns_sidebar_switch = Vis sidebar under blokkene
 slice_columns_syes = Ja
+
+slice_columns_discontinued = slice_columns videreudvikles ikke længere. Efterfølgeren er {0}. Brug {0} til nye projekter.

@@ -17,3 +17,5 @@ slice_columns_definitions = Mapping of the CSS classes
 slice_columns_definitions_notice = Here you can assign the number of columns to the CSS classes, e.g. of a framework. For more information see help.
 slice_columns_sidebar_switch = Show sidebar underneath the blocks
 slice_columns_syes = yes
+
+slice_columns_discontinued = slice_columns is no longer developed. Its successor is {0} (column blocks with real modules, freely designed grids, column widths via grips). Please use {0} for new projects.
